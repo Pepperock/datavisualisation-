@@ -1,1 +1,55 @@
-# Some works and codes related to data visualisations 
+# Cartography and Spatial Data Visualization
+
+**Yuyang Zhang** · Geography, University of California, Santa Barbara
+
+[Maps](#maps) · [Research illustrations](#research-illustrations) · [Infographic](#infographic) · [Five-map atlas (PDF)](chap1-5.pdf)
+
+## Maps
+
+### U.S. military deployments in 2021
+
+[![World map of U.S. military bases with enlarged views of Europe and East Asia](assets/deployments.png)](assets/deployments.png)
+
+Circles show the number of bases. The labels in the two regional insets distinguish base counts from personnel totals in the United Kingdom, Germany, Japan and South Korea.
+
+### Drone strikes in Afghanistan, 2015–2018
+
+[![Terrain map of Afghanistan with proportional symbols for reported deaths and four annual charts](assets/afghanistan.png)](assets/afghanistan.png)
+
+I used terrain and provincial boundaries to put the locations of reported strikes in context. The four charts show how the civilian share of reported deaths varied by year.
+
+These maps are part of a [five-map atlas](chap1-5.pdf) I designed for James Cheshire’s Cartography and Data Visualization course at University College London. Each map reflects the period shown.
+
+## Research illustrations
+
+I designed the figures below while working as a research assistant at Peking University. The linked papers credit the research teams behind each study.
+
+### Estimating building and transport materials in 50 Chinese cities
+
+The two green panels follow separate calculations for buildings and transport networks. The branches meet at the spatial analysis stage, where the estimates share a 500 m grid.
+
+<p align="center">
+  <a href="assets/city-stocks.png"><img src="assets/city-stocks.png" width="575" alt="Workflow tracing building footprints and transport networks through material stock estimation and spatial analysis"></a>
+</p>
+
+[Huang et al. · Big Geodata Reveals Spatial Patterns of Built Environment Stocks Across and Within Cities in China](https://doi.org/10.1016/j.eng.2023.05.015)
+
+### How GWRBoost combines local estimates
+
+[![Detail of a GWRBoost diagram showing successive local models and their combined coefficients](assets/gwrboost-detail.png)](assets/gwrboost-detail.png)
+
+This detail from my illustration shows how the same locations enter successive rounds of geographically weighted regression. The bottom row traces the contribution of each round to the final coefficient vector.
+
+[Wang et al. · GWRBoost](https://arxiv.org/abs/2212.05814)
+
+## Infographic
+
+### Attacks, deaths and injuries in Afghanistan, 1973–2017
+
+I paired a radial chart of annual attack counts with a stacked chart of deaths and injuries. The two views separate how often attacks occurred from the number of people harmed.
+
+<p align="center">
+  <a href="afghan.png"><img src="afghan.png" width="620" alt="Annual attack counts arranged in a circle alongside a timeline of deaths and injuries in Afghanistan"></a>
+</p>
+
+[Plotting notes in R and ggplot2](afghanistan_terror_graph/w9code.Rmd) · The source data are not included.
