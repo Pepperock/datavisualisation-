@@ -29,18 +29,18 @@ I designed the figures below while working as a research assistant at Peking Uni
 The two green panels follow separate calculations for buildings and transport networks. The branches meet at the spatial analysis stage, where the estimates share a 500 m grid.
 
 <p align="center">
-  <a href="assets/city-stocks.png"><img src="assets/city-stocks.png" width="575" alt="Workflow tracing building footprints and transport networks through material stock estimation and spatial analysis"></a>
+  <a href="https://www.sciencedirect.com/science/article/pii/S2095809923002710"><img src="assets/city-stocks.png" width="575" alt="Workflow tracing building footprints and transport networks through material stock estimation and spatial analysis"></a>
 </p>
 
-[Huang et al. · Big Geodata Reveals Spatial Patterns of Built Environment Stocks Across and Within Cities in China](https://doi.org/10.1016/j.eng.2023.05.015)
+[Huang et al. · Big Geodata Reveals Spatial Patterns of Built Environment Stocks Across and Within Cities in China](https://www.sciencedirect.com/science/article/pii/S2095809923002710) · [Full-size figure](assets/city-stocks.png)
 
 ### How GWRBoost combines local estimates
 
-[![Detail of a GWRBoost diagram showing successive local models and their combined coefficients](assets/gwrboost-detail.png)](assets/gwrboost-detail.png)
+[![Detail of a GWRBoost diagram showing successive local models and their combined coefficients](assets/gwrboost-detail.png)](https://www.tandfonline.com/doi/full/10.1080/24694452.2026.2648327#d1e493)
 
 This detail from my illustration shows how the same locations enter successive rounds of geographically weighted regression. The bottom row traces the contribution of each round to the final coefficient vector.
 
-[Wang et al. · GWRBoost](https://arxiv.org/abs/2212.05814)
+[Wang et al. · GWRBoost: A Geographically Weighted Gradient Boosting Framework for Enhanced Explainable Quantification of Spatially Varying Relationships](https://www.tandfonline.com/doi/full/10.1080/24694452.2026.2648327#d1e493) · [Full-size detail](assets/gwrboost-detail.png)
 
 ## Infographic
 
