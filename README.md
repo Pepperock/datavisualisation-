@@ -2,7 +2,9 @@
 
 **Yuyang Zhang** · Geography, University of California, Santa Barbara
 
-[Maps](#maps) · [Research illustrations](#research-illustrations) · [Infographic](#infographic) · [Five-map atlas (PDF)](chap1-5.pdf)
+[Maps](#maps) · [Research illustrations](#research-illustrations) · [Infographic](#infographic)
+
+I created the [five-map atlas (Chapters 1–5, PDF)](chap1-5.pdf), the [infographic on terrorist attacks in Afghanistan](afghan.png), and the [U.S. COVID-19 map](us_covid.png) for *Cartography and Data Visualization* (GEOG0162), taught by James Cheshire at University College London (UCL).
 
 ## Maps
 
@@ -17,8 +19,6 @@ Circles show the number of bases. The labels in the two regional insets distingu
 [![Terrain map of Afghanistan with proportional symbols for reported deaths and four annual charts](assets/afghanistan.png)](assets/afghanistan.png)
 
 I used terrain and provincial boundaries to put the locations of reported strikes in context. The four charts show how the civilian share of reported deaths varied by year.
-
-These maps are part of a [five-map atlas](chap1-5.pdf) I designed for James Cheshire’s Cartography and Data Visualization course at University College London. Each map reflects the period shown.
 
 ## Research illustrations
 
